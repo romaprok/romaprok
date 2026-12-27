@@ -1,8 +1,8 @@
 👋 Hi, I’m **Roman Prokopets**!
 
-## I’m a *Full-Stack Developer*
+## I’m a *Front-end Developer*
 
-I love building complex user interfaces that make even the most demanding tasks feel simple. I’m growing as a full-stack developer by designing APIs, modeling data, and connecting it all to the interfaces I build.
+I love building complex user interfaces that feel simple to use. I’m also actively developing my back-end skills, and I especially enjoy designing APIs and figuring out how to structure the data behind those interfaces.
 
 ### Languages and Technologies
 
