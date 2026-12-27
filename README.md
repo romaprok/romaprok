@@ -1,6 +1,8 @@
 👋 Hi, I’m **Roman Prokopets**!
 
-## I’m a *Front-end Developer*
+## I’m a *Full-Stack Developer*
+
+I love building complex user interfaces that make even the most demanding tasks feel simple. I’m growing as a full-stack developer by designing APIs, modeling data, and connecting it all to the interfaces I build.
 
 ### Languages and Technologies
 
@@ -21,5 +23,3 @@
 ![TypeORM](https://img.shields.io/badge/TypeORM-000000?style=for-the-badge&logo=typeorm&logoColor=FE533A)
 ![Mongoose](https://img.shields.io/badge/Mongoose-000000?style=for-the-badge&logo=mongoose&logoColor=E74545)
 ![Docker](https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=2496ED)
-
-> A good interface makes the next step obvious.
